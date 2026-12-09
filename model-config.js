@@ -6,7 +6,7 @@
  */
 window.MOCHI_MODEL_CONFIG = {
   // 自定义树上角色透明 PNG；留空字符串可恢复原版角色
-  characterImage: './assets/characters/olou-chibi-cutout.png?v=20261209-2',
+  characterImage: './assets/characters/olou-chibi-cutout.png?v=20261209-3',
 
   // 整棵树的高度、底部半径与灯带螺旋圈数
   treeHeight: 7.15,
